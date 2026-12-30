@@ -13,7 +13,7 @@ record(ai,"$(Sys)$(Dev)AI:Ch$(CHAN)-I")
 	field(EGUL, "$(EGUL=0)")
 	field(LINR, "$(LINR=SLOPE)")
 	field(ADEL, "$(ADEL=0)")
-	field(MDEL, "$(MDEL=0)")
+	field(MDEL, "$(MDEL=-1)")
 	field(INP, "@device=$(DEVICE),pos=$(POS),channel=$(CHAN),type=EL3068")
 	info(autosaveFields_pass0, "DESC ASLO AOFF PREC EGU")
 }
